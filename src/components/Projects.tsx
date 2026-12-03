@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { assetPath } from "@/lib/asset-path";
 
 export interface Project {
   id: string;
@@ -25,7 +26,7 @@ const PROJECTS: Project[] = [
     tags: ["Python", "Pandas", "NumPy", "Matplotlib", "Regex"],
     color: "#FC6B2F",
     glowColor: "rgba(252, 107, 47, 0.35)",
-    image: "/images/project-flux.png",
+    image: assetPath("/images/project-flux.png"),
   },
   {
     id: "certificate-verification",
@@ -36,7 +37,7 @@ const PROJECTS: Project[] = [
     tags: ["Blockchain", "SQL", "JavaScript", "HTML5", "CSS3"],
     color: "#6366F1",
     glowColor: "rgba(99, 102, 241, 0.35)",
-    image: "/images/project-nexus.png",
+    image: assetPath("/images/project-nexus.png"),
   },
   {
     id: "movie-genre",
@@ -47,7 +48,7 @@ const PROJECTS: Project[] = [
     tags: ["TensorFlow", "Keras", "OpenCV", "Python", "ResNet50"],
     color: "#10B981",
     glowColor: "rgba(16, 185, 129, 0.35)",
-    image: "/images/project-zenith.png",
+    image: assetPath("/images/project-zenith.png"),
   },
   {
     id: "spark-hadoop-analyzer",
@@ -58,7 +59,7 @@ const PROJECTS: Project[] = [
     tags: ["Apache Spark", "Hadoop", "Big Data", "Python", "IEEE"],
     color: "#D4A373",
     glowColor: "rgba(212, 163, 115, 0.35)",
-    image: "/images/mocha-miso.png",
+    image: assetPath("/images/mocha-miso.png"),
     liveUrl: "https://doi.org/10.1109/ICKECS70176.2026.11527568",
   },
 ];

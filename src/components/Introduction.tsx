@@ -1,6 +1,7 @@
 "use client";
 
 import ScrollExpand from "./ScrollExpand";
+import { assetPath } from "@/lib/asset-path";
 
 export default function Introduction() {
   return (
@@ -9,7 +10,7 @@ export default function Introduction() {
           The frame starts as a compact window and expands to full-bleed
           as the user scrolls past the hero section. */}
       <ScrollExpand
-        src="/images/philosophy-bg.jpg"
+        src={assetPath("/images/philosophy-bg.jpg")}
         alt="Dark atmospheric background"
         title="The Philosophy"
         scrollHint="Scroll"

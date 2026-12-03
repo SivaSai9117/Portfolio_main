@@ -66,9 +66,18 @@ An interactive, dark-themed portfolio showcasing work across **Machine Learning*
 
 3. **Available scripts:**
    - `npm run dev` — Start the Next.js development server
-   - `npm run build` — Build the production bundle
+   - `npm run build` — Build the static export into `out/`
    - `npm run start` — Start the production server
    - `npm run lint` — Run ESLint checks
+
+## Deployment (GitHub Pages)
+
+This repository includes static export support (`output: "export"` in `next.config.ts`) and a GitHub Actions workflow (`.github/workflows/deploy.yml`) that builds with `basePath: "/Portfolio_main"` and deploys `./out` on every push to `main`.
+
+To enable hosting on GitHub:
+1. Open the repository **Settings → Pages**.
+2. Under **Build and deployment → Source**, select **GitHub Actions**.
+3. Your site will be published at `https://sivasai9117.github.io/Portfolio_main/`.
 
 ## Connect
 

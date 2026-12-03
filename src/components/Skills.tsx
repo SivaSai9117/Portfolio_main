@@ -3,6 +3,7 @@
 import { useMemo } from "react";
 import SectionHeading from "./SectionHeading";
 import DriftWall, { DriftWallItem } from "./DriftWall";
+import { assetPath } from "@/lib/asset-path";
 
 interface Skill {
   name: string;
@@ -45,7 +46,7 @@ const SKILLS: Skill[] = [
 export default function Skills() {
   const driftWallItems: DriftWallItem[] = useMemo(() => {
     return SKILLS.map((skill) => ({
-      image: "/images/skill-tile-bg.png",
+      image: assetPath("/images/skill-tile-bg.png"),
       title: skill.name,
       icon: skill.icon,
     }));
